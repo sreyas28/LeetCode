@@ -28,7 +28,7 @@ public class ProblemNo1202 {
             for (int i = 0; i < sLen; i++) {
                 if (visited[i]) continue;
 
-                List<Integer> indies = bfs(i, s, adjMat, visited);
+                List<Integer> indies = bfs(i, adjMat, visited);
 
                 if (indies.isEmpty()) continue;
                 indies.sort(Integer::compareTo);
